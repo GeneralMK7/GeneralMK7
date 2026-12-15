@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://images.weserv.nl/?url=github.com/GeneralMK7.png&w=160&h=160&fit=cover&mask=circle" width="140" />
+
 
 # Madhu Kiran Golla
 
